@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="brand">NovaShop</a>
+    <div class="nav-links">
+      <a href="index.html">Products</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+      <a href="login.html" id="auth-link">Login</a>
+    </div>
+  </nav>
+
+  <main>
+    <a href="index.html" class="btn-secondary" style="display:inline-block; padding: 0.5rem 1rem; margin-bottom: 2rem; border-radius: 8px; text-decoration: none;">&larr; Back to Products</a>
+
+    <div class="product-detail">
+      <img id="product-img" src="https://via.placeholder.com/500" alt="Product Image" class="product-detail-img">
+      
+      <div class="product-info">
+        <h1 id="name">Loading Product...</h1>
+        <div class="price" id="price"></div>
+        <p class="desc" id="desc"></p>
+        <button onclick="addToCart()" class="btn">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

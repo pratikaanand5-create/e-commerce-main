@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - NovaShop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="brand">NovaShop</a>
+    <div class="nav-links">
+      <a href="index.html">Products</a>
+      <a href="cart.html" style="color: var(--primary); font-weight: 700;">Cart (<span id="cart-count">0</span>)</a>
+      <a href="login.html" id="auth-link">Login</a>
+    </div>
+  </nav>
+
+  <main style="max-width: 800px;">
+    <h1 style="margin-bottom: 2rem; color: var(--dark);">Your Shopping Cart</h1>
+    
+    <div class="cart-wrap">
+      <div id="cartItems">
+        <!-- populated via JS -->
+      </div>
+      
+      <div class="cart-total" id="cart-total">Total: $0.00</div>
+      
+      <button onclick="checkout()" class="btn">Proceed to Checkout</button>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
